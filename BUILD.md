@@ -180,7 +180,7 @@ Gemeinsame Hinweise unter den Karten:
 ## Phase 8 – Deployment
 
 - [ ] Repo zu GitHub, Vercel/Netlify verbinden
-- [ ] Domain `icmimar-ayilmazkan.com` verbinden, HTTPS
+- [x] Domain `icmimar-ayilmazkan.com` verbunden (Cloudflare Registrar → Vercel-Projekt `icmimar-ayilmazkan`, www → 308 auf Hauptdomain), HTTPS aktiv
 - [ ] Google Business Profile / Instagram-Bio-Link auf die Website setzen (Hinweis an Kundin)
 
 ---
