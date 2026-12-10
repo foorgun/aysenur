@@ -29,3 +29,5 @@ pnpm-debug.log*
 
 # Playwright screenshots (QA)
 /screenshots
+.vercel
+.env*
