@@ -90,10 +90,10 @@ const privacy = localizedPath('/gizlilik', lang);
           target="_blank"
           rel="noopener"
           aria-label={`${t('footer.credit')} foorgun.ai (${t('a11y.newTab')})`}
-          class="credit group inline-flex items-center gap-2 text-xs"
+          class="credit group inline-flex items-center gap-2.5 text-sm"
         >
           <span>{t('footer.credit')}</span>
-          <Image src={foorgunLogo} alt="" widths={[96, 192]} sizes="96px" class="h-auto w-24" />
+          <Image src={foorgunLogo} alt="" widths={[128, 256]} sizes="128px" class="h-auto w-32" />
         </a>
       </div>
     </div>
@@ -101,15 +101,17 @@ const privacy = localizedPath('/gizlilik', lang);
 </footer>
 
 <style>
-  /* dezent, damit die Marke der Kundin im Vordergrund bleibt; beim Hover volle Farbe */
+  /* Logo in Originalfarben (Orange-Akzent), Hover hebt es leicht an */
   .credit img {
-    opacity: 0.6;
-    filter: grayscale(1);
-    transition: opacity 0.2s ease, filter 0.2s ease;
+    transition: transform 0.2s ease;
   }
   .credit:hover img,
   .credit:focus-visible img {
-    opacity: 1;
-    filter: none;
+    transform: translateY(-1px);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .credit img {
+      transition: none;
+    }
   }
 </style>
