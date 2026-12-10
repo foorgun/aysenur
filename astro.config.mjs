@@ -6,8 +6,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  // TODO(content): Domain – finale Domain eintragen, sobald sie gekauft ist
-  site: 'https://aysenuryilmazkan.com',
+  site: 'https://icmimar-ayilmazkan.com',
   trailingSlash: 'always',
 
   i18n: {

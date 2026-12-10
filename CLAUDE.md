@@ -39,7 +39,8 @@ Das Logo nicht als Bild mit Tippfehler einbinden – entweder korrigierte Logoda
 - **Astro** (statisch, schnell, eingebautes i18n-Routing) + **Tailwind CSS**
 - Kein Backend, keine Datenbank. Inhalte in `src/content/` bzw. `src/i18n/*.json`
 - Bilder über `astro:assets` (`<Image />` / `<Picture />`) → automatisch AVIF/WebP, responsive, lazy
-- Deployment: Vercel oder Netlify (statischer Build), eigene Domain
+- Deployment: Vercel oder Netlify (statischer Build), Domain **`icmimar-ayilmazkan.com`** (`site` in `astro.config.mjs`)
+- Footer enthält einen dezenten Credit „Web sitesi / Website by foorgun.ai“ (Link auf https://foorgun.ai) – bewusst gewollt, nicht entfernen
 - Keine schweren Libraries. Animationen nur per CSS / kleinem Vanilla-JS (IntersectionObserver)
 - Lightbox für die Galerie: leichtgewichtig (z. B. eigene Lösung oder `photoswipe`), keine jQuery
 

@@ -14,7 +14,7 @@ Projektkontext und Regeln stehen in `CLAUDE.md`.
   ```js
   i18n: { defaultLocale: 'tr', locales: ['tr', 'en'], routing: { prefixDefaultLocale: false } }
   ```
-- [x] `site` in Config auf die finale Domain setzen. Empfehlung: **`aysenuryilmazkan.com`** (Alternativen: `yilmazkan.design`, `yilmazkaninterior.com`) – Verfügbarkeit prüfen, bis dahin `TODO(content): Domain`
+- [x] `site` in Config auf die finale Domain setzen. → **`icmimar-ayilmazkan.com`** (festgelegt Dez. 2026)
 - [x] `assets-raw.zip` im Projekt-Root entpacken → `assets-raw/<slug>/…` (Ordner ist in `.gitignore`)
 - [x] Ordnerstruktur:
   ```
@@ -180,7 +180,7 @@ Gemeinsame Hinweise unter den Karten:
 ## Phase 8 – Deployment
 
 - [ ] Repo zu GitHub, Vercel/Netlify verbinden
-- [ ] Domain verbinden (`TODO(content)`), HTTPS
+- [ ] Domain `icmimar-ayilmazkan.com` verbinden, HTTPS
 - [ ] Google Business Profile / Instagram-Bio-Link auf die Website setzen (Hinweis an Kundin)
 
 ---
@@ -190,7 +190,7 @@ Gemeinsame Hinweise unter den Karten:
 - [x] WhatsApp-Nummer bestätigt
 - [x] Projekte selbst realisiert – bestätigt
 - [x] Bilder aus PDF extrahiert (`assets-raw.zip`) – keine Originale vorhanden
-- [ ] Domain kaufen (Empfehlung `aysenuryilmazkan.com`)
+- [x] Domain festgelegt: `icmimar-ayilmazkan.com`
 - [ ] Paketpreise von Ayşenur freigeben lassen + KDV-Hinweis
 - [ ] Logo: korrigiertes „INTERIOR DESIGN" – bis dahin Logo als HTML/CSS nachbauen (Script-Wortmarke + Untertitel) – HTML/CSS-Nachbau ist eingebaut, korrigierte Logodatei fehlt weiterhin
 - [ ] Projektdetails (Ort, Jahr, 1–2 Sätze) je Projekt

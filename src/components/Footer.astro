@@ -1,5 +1,7 @@
 ---
+import { Image } from 'astro:assets';
 import Band from './Band.astro';
+import foorgunLogo from '../assets/brand/foorgun-logo.png';
 import Icon from './Icon.astro';
 import Logo from './Logo.astro';
 import { NAV, SITE, instagramUrl, mailtoUrl, waLink } from '../config/site';
@@ -78,10 +80,36 @@ const privacy = localizedPath('/gizlilik', lang);
     <!-- rechter Innenabstand hält den schwebenden WhatsApp-Button von den Links frei -->
     <div class="container-page flex flex-col gap-2 py-5 pr-24 text-sm text-muted-ink md:flex-row md:items-center md:justify-between">
       <p>© {new Date().getFullYear()} {SITE.name}. {t('footer.rights')}</p>
-      <ul class="flex flex-wrap gap-x-5">
-        <li><a href={privacy} class="footer-link">{t('footer.privacy')}</a></li>
-        <li><a href={`${privacy}#imprint`} class="footer-link">{t('footer.imprint')}</a></li>
-      </ul>
+      <div class="flex flex-col gap-3 md:flex-row md:items-center md:gap-8">
+        <ul class="flex flex-wrap gap-x-5">
+          <li><a href={privacy} class="footer-link">{t('footer.privacy')}</a></li>
+          <li><a href={`${privacy}#imprint`} class="footer-link">{t('footer.imprint')}</a></li>
+        </ul>
+        <a
+          href="https://foorgun.ai"
+          target="_blank"
+          rel="noopener"
+          aria-label={`${t('footer.credit')} foorgun.ai (${t('a11y.newTab')})`}
+          class="credit group inline-flex items-center gap-2 text-xs"
+        >
+          <span>{t('footer.credit')}</span>
+          <Image src={foorgunLogo} alt="" widths={[96, 192]} sizes="96px" class="h-auto w-24" />
+        </a>
+      </div>
     </div>
   </div>
 </footer>
+
+<style>
+  /* dezent, damit die Marke der Kundin im Vordergrund bleibt; beim Hover volle Farbe */
+  .credit img {
+    opacity: 0.6;
+    filter: grayscale(1);
+    transition: opacity 0.2s ease, filter 0.2s ease;
+  }
+  .credit:hover img,
+  .credit:focus-visible img {
+    opacity: 1;
+    filter: none;
+  }
+</style>
