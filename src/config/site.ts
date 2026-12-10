@@ -12,6 +12,8 @@ export const SITE = {
   serviceArea: { tr: 'Türkiye, KKTC & yurt dışı', en: 'Türkiye, Cyprus & worldwide' },
   software: ['AutoCAD', 'SketchUp', '3ds Max', 'Corona Renderer', 'Enscape'],
   ogImage: '/og.jpg',
+  // Credit im Footer – ?ref= macht Besuche von dieser Seite in der foorgun.ai-Statistik sichtbar
+  creditUrl: 'https://foorgun.ai/?ref=yilmazkan',
 } as const;
 
 export const waLink = (text: string) =>
